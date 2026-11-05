@@ -29,11 +29,24 @@
 
 ## 🧰 Tech stack
 
-**Languages & UI:** TypeScript · JavaScript · HTML · CSS · React
+### Languages & interface
 
-**Build & delivery:** Vite · Git · GitHub Actions · GitHub Pages
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-149ECA?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+</p>
 
-**Document & data work:** PDF.js · CSV tooling · browser APIs
+### Build & delivery
+
+<p>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages" />
+  <img src="https://img.shields.io/badge/PDF.js-0B6E99?style=for-the-badge" alt="PDF.js" />
+</p>
 
 ## 🧭 What I’m focused on
 
@@ -44,11 +57,21 @@
 
 ## 📊 GitHub activity
 
-I’m steadily building and publishing small tools in the open. See the [repository list](https://github.com/goutham-valugula?tab=repositories) for the latest work and source.
+<p align="center">
+  <a href="https://github.com/goutham-valugula">
+    <img src="https://ghchart.rshah.org/0969da/goutham-valugula" alt="Goutham’s GitHub contribution activity" width="100%" />
+  </a>
+</p>
+
+<p align="center">Building and publishing useful tools in the open · <a href="https://github.com/goutham-valugula?tab=repositories">Browse all repositories</a></p>
 
 ## 📫 Connect
 
-[LinkedIn](https://www.linkedin.com/in/gouthamvalugula/)
+<p>
+  <a href="https://www.linkedin.com/in/gouthamvalugula/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+</p>
 
 ---
 

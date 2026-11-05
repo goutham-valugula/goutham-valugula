@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-header.svg" alt="Goutham Valugula — building useful software" width="100%" />
+  <img src="assets/profile-banner-no-photo.png" alt="Goutham Valugula — turning IT complexity into AI-powered business value" width="100%" />
 </p>
 
 <h1 align="center">Hi, I’m Goutham 👋</h1>

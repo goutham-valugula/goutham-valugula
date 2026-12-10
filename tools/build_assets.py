@@ -82,9 +82,9 @@ def glyph(kind, uid, x, y, scale=1.0):
 def chip_row(chips, x, y):
     out, cx = [], x
     for c in chips:
-        w = int(len(c) * 6.9 + 22)
+        w = int(len(c) * 7.3 + 24)
         out.append(f'<rect x="{cx}" y="{y}" width="{w}" height="26" rx="13" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/>'
-                   f'<text x="{cx + w / 2}" y="{y + 17.5}" text-anchor="middle" font-size="12" font-weight="600" fill="{SOFT}">{escape(c)}</text>')
+                   f'<text x="{cx + w / 2}" y="{y + 17.5}" text-anchor="middle" font-size="12.5" font-weight="600" fill="{SOFT}">{escape(c)}</text>')
         cx += w + 8
     return "".join(out)
 
@@ -115,8 +115,8 @@ def project_card(i, p):
              + f'<text x="96" y="52" font-size="25" font-weight="800" letter-spacing="-0.4" fill="{TEXT}">{escape(name)}</text>'
              + f'<text x="96" y="72" font-size="11" font-weight="700" letter-spacing="1.6" fill="{a}">{escape(cat)}</text>'
              + pill(badge, 540 - 26, 28, accent)
-             + f'<text x="28" y="122" font-size="14" fill="{MUTED}">{escape(lines[0])}</text>'
-             + f'<text x="28" y="144" font-size="14" fill="{MUTED}">{escape(lines[1])}</text>'
+             + f'<text x="28" y="123" font-size="15.5" fill="{MUTED}">{escape(lines[0])}</text>'
+             + f'<text x="28" y="146" font-size="15.5" fill="{MUTED}">{escape(lines[1])}</text>'
              + chip_row(chips, 28, 166))
     return fname, svg(540, 210, uid, accent, inner, f"{name} ({cat.title()})", " ".join(lines) + " Stack: " + ", ".join(chips) + ".")
 
@@ -153,7 +153,7 @@ def tagline():
     texts = []
     for i, (plain, hot) in enumerate(lines):
         texts.append(
-            f'<text x="{w / 2}" y="41" text-anchor="middle" font-size="26" font-weight="800" letter-spacing="-0.4" fill="{TEXT}" opacity="0">'
+            f'<text x="{w / 2}" y="41" text-anchor="middle" font-size="26" font-weight="800" letter-spacing="-0.4" fill="{TEXT}" opacity="{1 if i == 0 else 0}">'
             f'{escape(plain)}<tspan fill="#ffc21a">{escape(hot)}</tspan>'
             f'<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.27;0.33;1" dur="{dur}s" begin="{i * dur / 3}s" repeatCount="indefinite"/></text>')
     first = lines[0]

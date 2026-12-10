@@ -95,14 +95,6 @@ cp -R agent-skills/skills/analysis/decision-report-studio ~/.claude/skills/
   <img src="https://img.shields.io/badge/AI_Agents-SKILL.md-ffc21a?style=for-the-badge&labelColor=0a1a3c" alt="AI agent skills in SKILL.md format" />
 </p>
 
-## 📊 Activity
-
-<p align="center">
-  <a href="https://github.com/goutham-valugula">
-    <img src="https://ghchart.rshah.org/ffb300/goutham-valugula" alt="Goutham’s GitHub contribution activity" width="100%" />
-  </a>
-</p>
-
 ## 📫 Let’s connect
 
 Building something where **AI meets real business process**, or want to try a skill on a real task? Say hello on [LinkedIn](https://www.linkedin.com/in/gouthamvalugula/), or open an issue on any repo. Specific feedback ("this step confused me", "this case is missing") is the most useful kind.
